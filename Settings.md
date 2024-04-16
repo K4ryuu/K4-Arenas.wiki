@@ -149,5 +149,5 @@ Each setting defines a specific type of round within the game, including weapon 
 	LMG - 3
 	Shotgun - 4
 	Pistol - 5
-	All Primary - 6
+	Both Random - 6 (if this set, everything is ignored, and player gets random pistol and primary)
 
